@@ -35,7 +35,7 @@ theme = 'hugo-paper'
   [[menu.main]]
     identifier = "cv"
     name = "CV"
-    url = "/resume.pdf"
+    url = "/cv/"
     weight = 30
 
 [markup]
