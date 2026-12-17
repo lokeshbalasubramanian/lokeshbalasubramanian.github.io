@@ -6,7 +6,7 @@ Personal website and blog, built with [Hugo](https://gohugo.io/) on a customized
 ## Structure
 
 ```
-content/      Pages (about, publications, CV) and blog posts (content/posts/)
+content/      Pages (about, publications) and blog posts (content/posts/)
 layouts/      Template overrides for the theme
 assets/       custom.css (site and blog styling)
 static/       Files served as-is (resume PDF, images, icons)
@@ -43,4 +43,4 @@ Math is rendered with KaTeX: inline `$...$` or `\(...\)`, display `$$...$$` or `
 ## Deployment
 
 Pushing to `master` triggers `.github/workflows/hugo.yml`, which builds the site
-and deploys it to GitHub Pages. To update the CV, replace `static/resume.pdf`.
+and deploys it to GitHub Pages. To update the CV, edit `cv/resume.tex`, then run `cd cv && pdflatex resume.tex && cp resume.pdf ../static/resume.pdf`.

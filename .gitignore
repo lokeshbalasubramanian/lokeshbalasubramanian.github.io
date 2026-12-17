@@ -7,3 +7,7 @@
 .DS_Store
 .vscode/
 .idea/
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.pdf
